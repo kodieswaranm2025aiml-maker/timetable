@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Staff Timetable</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div><p class="eyebrow">CAMPUS PORTAL</p><h1>Staff Timetable</h1></div>
+    <span class="live"><i></i> Schedule viewer</span>
+  </header>
+
+  <main class="layout">
+    <aside class="staff-panel">
+      <div class="panel-heading"><div><p class="eyebrow">DIRECTORY</p><h2>Staff members</h2></div><span id="staffCount" class="count">0</span></div>
+      <input id="searchInput" class="search" type="search" placeholder="Search staff or department..." />
+      <div id="staffList" class="staff-list"><p class="muted">Loading staff...</p></div>
+    </aside>
+
+    <section class="schedule-panel">
+      <div id="welcome" class="welcome">
+        <div class="welcome-icon">▦</div>
+        <h2>Select a staff member</h2>
+        <p>Choose a name from the staff list to view their weekly timetable.</p>
+      </div>
+      <div id="timetableView" hidden>
+        <div class="schedule-heading">
+          <div><p class="eyebrow">WEEKLY SCHEDULE</p><h2 id="staffName"></h2><p id="staffMeta" class="muted"></p></div>
+          <span class="week-label">MON – FRI</span>
+        </div>
+        <div class="legend"><span><i class="class-dot"></i> Class / Duty</span><span><i class="free-dot"></i> Free period</span><span><i class="lunch-dot"></i> Lunch</span></div>
+        <div class="table-wrap">
+          <table id="timetable">
+            <thead><tr><th>Day</th><th>09:00–09:50</th><th>09:50–10:40</th><th>10:50–11:40</th><th>11:40–12:30</th><th>12:30–01:15</th><th>01:15–02:05</th><th>02:05–02:55</th><th>03:05–03:55</th></tr></thead>
+            <tbody id="timetableBody"></tbody>
+          </table>
+        </div>
+        <p class="note">* Sample timetable for demonstration. Update the data file with your institution's actual schedule.</p>
+      </div>
+    </section>
+  </main>
+  <footer>Staff Timetable Portal <span>•</span> Demo project</footer>
+  <script src="app.js"></script>
+</body>
+</html>
